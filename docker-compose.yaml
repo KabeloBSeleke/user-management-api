@@ -5,10 +5,9 @@ services:
     image: mysql:8.0
     container_name: user-management-mysql
     environment:
-      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_ROOT_PASSWORD: root
       MYSQL_DATABASE: user_management_db
-      MYSQL_USER: devuser
-      MYSQL_PASSWORD: devpassword
+      MYSQL_ROOT_USER: root
     ports:
       - "3306:3306"
     volumes:
